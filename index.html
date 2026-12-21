@@ -34,7 +34,50 @@
         </div>
     </header>
 
+<!-- Authentication -->
+<section class="auth-section" id="account">
+    <div class="container auth-box">
 
+        <span class="hero-label">حساب کاربری درسینو</span>
+        <h2>به درسینو خوش آمدی</h2>
+        <p>برای استفاده از امکانات سایت وارد حساب خودت شو.</p>
+
+        <form id="authForm">
+            <input
+                type="email"
+                id="authEmail"
+                placeholder="آدرس ایمیل"
+                required
+            >
+
+            <input
+                type="password"
+                id="authPassword"
+                placeholder="رمز عبور"
+                minlength="6"
+                required
+            >
+
+            <div class="auth-buttons">
+                <button type="submit" id="loginBtn">
+                    ورود
+                </button>
+
+                <button type="button" id="signupBtn">
+                    ثبت‌نام
+                </button>
+            </div>
+        </form>
+
+        <div id="authMessage"></div>
+
+        <div id="userPanel" hidden>
+            <p id="userInfo"></p>
+            <button type="button" id="logoutBtn">خروج از حساب</button>
+        </div>
+
+    </div>
+</section>
     <!-- Hero -->
     <main>
 
