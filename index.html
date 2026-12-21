@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DARSINO | درسینو</title>
+
+    <meta name="description" content="درسینو، مرجع جزوه‌ها و منابع آموزشی دانش‌آموزان">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container nav">
+
+            <a href="#" class="logo">
+                <span class="logo-icon">D</span>
+                DARSINO
+            </a>
+
+            <nav class="menu">
+                <a href="#home">خانه</a>
+                <a href="#notes">جزوه‌ها</a>
+                <a href="#about">درباره ما</a>
+            </nav>
+
+            <a href="#notes" class="nav-button">مشاهده جزوه‌ها</a>
+
+        </div>
+    </header>
+
+
+    <!-- Hero -->
+    <main>
+
+        <section class="hero" id="home">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+
+                    <span class="hero-label">
+                        دنیای یادگیری هوشمند
+                    </span>
+
+                    <h1>
+                        مسیر موفقیتت
+                        <span>از درسینو</span>
+                        شروع می‌شود.
+                    </h1>
+
+                    <p>
+                        به دنیای جزوه‌ها و منابع آموزشی درسینو خوش آمدی.
+                        اینجا می‌توانی منابع درسی مورد نیازت را پیدا کنی
+                        و راحت‌تر برای امتحانات آماده شوی.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#notes" class="primary-button">
+                            مشاهده جزوه‌ها
+                        </a>
+
+                        <a href="#about" class="secondary-button">
+                            بیشتر بدانید
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="hero-card">
+                    <div class="book-icon">📚</div>
+                    <h2>یادگیری بدون محدودیت</h2>
+                    <p>تمام منابع آموزشی در یک مکان</p>
+
+                    <div class="hero-stats">
+                        <div>
+                            <strong>24/7</strong>
+                            <span>دسترسی آنلاین</span>
+                        </div>
+
+                        <div>
+                            <strong>PDF</strong>
+                            <span>فایل‌های آموزشی</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- Search -->
+        <section class="search-section" id="notes">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span>کتابخانه آموزشی</span>
+                    <h2>جزوه مورد نظرت را پیدا کن</h2>
+                    <p>نام درس یا موضوع مورد نظرت را جستجو کن.</p>
+                </div>
+
+                <div class="search-box">
+                    <span>🔍</span>
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="جستجوی جزوه..."
+                    >
+                </div>
+
+                <div class="filters">
+                    <button class="filter active" data-filter="all">
+                        همه
+                    </button>
+
+                    <button class="filter" data-filter="computer">
+                        کامپیوتر
+                    </button>
+
+                    <button class="filter" data-filter="general">
+                        عمومی
+                    </button>
+                </div>
+
+
+                <!-- Notes -->
+                <div class="notes-grid" id="notesGrid">
+
+                    <div class="note-card" data-category="computer">
+
+                        <div class="note-icon">💻</div>
+
+                        <span class="note-category">کامپیوتر</span>
+
+                        <h3>جزوه طراحی وب</h3>
+
+                        <p>
+                            منابع آموزشی طراحی سایت و برنامه‌نویسی
+                        </p>
+
+                        <span class="file-type">PDF</span>
+
+                    </div>
+
+
+                    <div class="note-card" data-category="computer">
+
+                        <div class="note-icon">🌐</div>
+
+                        <span class="note-category">کامپیوتر</span>
+
+                        <h3>آموزش HTML و CSS</h3>
+
+                        <p>
+                            آموزش مقدماتی ساخت صفحات وب
+                        </p>
+
+                        <span class="file-type">PDF</span>
+
+                    </div>
+
+
+                    <div class="note-card" data-category="general">
+
+                        <div class="note-icon">📖</div>
+
+                        <span class="note-category">عمومی</span>
+
+                        <h3>جزوه دروس عمومی</h3>
+
+                        <p>
+                            منابع و نکات مهم دروس عمومی
+                        </p>
+
+                        <span class="file-type">PDF</span>
+
+                    </div>
+
+                </div>
+
+                <p class="empty-message" id="emptyMessage" hidden>
+                    جزوه‌ای با این مشخصات پیدا نشد.
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- Features -->
+        <section class="features">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span>امکانات درسینو</span>
+                    <h2>چرا درسینو؟</h2>
+                </div>
+
+                <div class="features-grid">
+
+                    <div class="feature-card">
+                        <div>📂</div>
+                        <h3>دسته‌بندی منظم</h3>
+                        <p>دسترسی آسان به جزوه‌های مختلف</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div>🔒</div>
+                        <h3>دسترسی کنترل‌شده</h3>
+                        <p>امکان مدیریت درخواست‌های دسترسی</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div>📱</div>
+                        <h3>طراحی واکنش‌گرا</h3>
+                        <p>قابل استفاده در گوشی و کامپیوتر</p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- About -->
+        <section class="about" id="about">
+            <div class="container about-content">
+
+                <div>
+                    <span class="hero-label">درباره درسینو</span>
+
+                    <h2>یادگیری، ساده‌تر از همیشه</h2>
+
+                    <p>
+                        درسینو با هدف جمع‌آوری و سازمان‌دهی جزوه‌ها
+                        و منابع آموزشی ساخته شده است تا دانش‌آموزان
+                        بتوانند راحت‌تر به محتوای مورد نیاز خود دسترسی داشته باشند.
+                    </p>
+                </div>
+
+                <div class="about-symbol">DARSINO</div>
+
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+
+            <div>
+                <a href="#" class="logo">
+                    <span class="logo-icon">D</span>
+                    DARSINO
+                </a>
+
+                <p>همراه تو در مسیر یادگیری</p>
+            </div>
+
+            <div class="creator">
+                طراحی و ساخت:
+                <strong>ابراهیم علی عسگری</strong>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            © 2026 DARSINO - تمام حقوق محفوظ است.
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
